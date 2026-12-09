@@ -1,0 +1,6 @@
+# Prueba 02 - SJF frente a FCFS
+# Formato: ID;llegada;rafaga;prioridad
+P1;0;7;1
+P2;2;4;1
+P3;4;1;1
+P4;5;4;1

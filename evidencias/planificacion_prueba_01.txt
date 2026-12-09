@@ -1,0 +1,32 @@
+================================================================================
+PRUEBA 01 | FCFS basico
+Objetivo: Calcular Gantt, esperas y retornos
+Procesos: P1(t=0,r=4,p=1) P2(t=1,r=3,p=1) P3(t=2,r=2,p=1) P4(t=3,r=1,p=1) 
+================================================================================
+Algoritmo: FCFS (First-Come, First-Served)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P2     | P3     | P4     |
+  0        4        7        9        10       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  4] P1     (duracion=4)
+  [ 4 -  7] P2     (duracion=3)
+  [ 7 -  9] P3     (duracion=2)
+  [ 9 - 10] P4     (duracion=1)
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        4        1      0         4        4         0         0          
+  P2     1        3        1      4         7        6         3         3          
+  P3     2        2        1      7         9        7         5         5          
+  P4     3        1        1      9         10       7         6         6          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 6,00
+  Tiempo medio de espera           : 3,50
+  Tiempo medio de primera respuesta: 3,50
+  Cambios de proceso               : 3 (interrupciones/expropiaciones: 0)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

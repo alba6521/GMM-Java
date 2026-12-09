@@ -1,0 +1,10 @@
+MODULO 05 - PROCESAMIENTO PARALELO
+Fichero: texto_prueba.txt
+Tiempo secuencial : 699,66 ms
+Tiempo concurrente: 203,79 ms
+Coincide referencia: true
+A -> Resultado_A.txt | PID=19912 | Salida=0 | Recuento=61200 (Ref=61200)
+E -> Resultado_E.txt | PID=16748 | Salida=0 | Recuento=68400 (Ref=68400)
+I -> Resultado_I.txt | PID=23524 | Salida=0 | Recuento=56400 (Ref=56400)
+O -> Resultado_O.txt | PID=8500 | Salida=0 | Recuento=54000 (Ref=54000)
+U -> Resultado_U.txt | PID=12028 | Salida=0 | Recuento=24000 (Ref=24000)

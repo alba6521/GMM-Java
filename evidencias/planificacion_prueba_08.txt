@@ -1,0 +1,34 @@
+================================================================================
+PRUEBA 08 | SRTF
+Objetivo: Analizar las interrupciones y el tiempo medio de espera
+Procesos: P1(t=0,r=10,p=1) P2(t=1,r=4,p=1) P3(t=2,r=2,p=1) P4(t=6,r=1,p=1) 
+================================================================================
+Algoritmo: SRTF (Shortest Remaining Time First)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P2     | P3     | P2*    | P4     | P1*    |
+  0        1        2        4        7        8        17       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  1] P1     (duracion=1) [Interrumpido]
+  [ 1 -  2] P2     (duracion=1) [Interrumpido]
+  [ 2 -  4] P3     (duracion=2)
+  [ 4 -  7] P2     (duracion=3) [Reanudacion]
+  [ 7 -  8] P4     (duracion=1)
+  [ 8 - 17] P1     (duracion=9) [Reanudacion]
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        10       1      0         17       17        7         0          
+  P2     1        4        1      1         7        6         2         0          
+  P3     2        2        1      2         4        2         0         0          
+  P4     6        1        1      7         8        2         1         1          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 6,75
+  Tiempo medio de espera           : 2,50
+  Tiempo medio de primera respuesta: 0,25
+  Cambios de proceso               : 5 (interrupciones/expropiaciones: 2)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

@@ -1,0 +1,9 @@
+[ClaseAuxiliarDemo] Ejecucion correcta.
+Directorio de trabajo del subproceso: C:\Users\albac\.gemini\antigravity\scratch\GMM-Java
+Argumentos recibidos (2): [--ok, Primera escritura (sobrescritura)]
+PID del subproceso: 2288
+[ClaseAuxiliarDemo] Ejecucion correcta.
+Directorio de trabajo del subproceso: C:\Users\albac\.gemini\antigravity\scratch\GMM-Java
+Argumentos recibidos (2): [--ok, Segunda escritura (anexion)]
+PID del subproceso: 928
+[STDOUT] Proceso auxiliar iniciado en: C:\Users\albac\.gemini\antigravity\scratch\GMM-Java

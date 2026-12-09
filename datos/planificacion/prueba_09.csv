@@ -1,0 +1,5 @@
+# Prueba 09 - Prueba propia 1: Intervalos de CPU inactiva
+# Formato: ID;llegada;rafaga;prioridad
+P1;0;3;1
+P2;5;4;1
+P3;11;2;1

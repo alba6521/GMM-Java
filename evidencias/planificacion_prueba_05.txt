@@ -1,0 +1,31 @@
+================================================================================
+PRUEBA 05 | Prioridades con expropiacion
+Objetivo: Verificar las interrupciones
+Procesos: P1(t=0,r=7,p=3) P2(t=2,r=4,p=1) P3(t=4,r=3,p=2) 
+================================================================================
+Algoritmo: Prioridades con expropiacion
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P2     | P3     | P1*    |
+  0        2        6        9        14       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  2] P1     (duracion=2) [Interrumpido]
+  [ 2 -  6] P2     (duracion=4)
+  [ 6 -  9] P3     (duracion=3)
+  [ 9 - 14] P1     (duracion=5) [Reanudacion]
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        7        3      0         14       14        7         0          
+  P2     2        4        1      2         6        4         0         0          
+  P3     4        3        2      6         9        5         2         2          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 7,67
+  Tiempo medio de espera           : 3,00
+  Tiempo medio de primera respuesta: 0,67
+  Cambios de proceso               : 3 (interrupciones/expropiaciones: 1)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

@@ -1,0 +1,33 @@
+================================================================================
+PRUEBA 03 | Round Robin q=2
+Objetivo: Comprobar los turnos y la espera media
+Procesos: P1(t=0,r=5,p=1) P2(t=1,r=4,p=1) P3(t=2,r=2,p=1) 
+================================================================================
+Algoritmo: Round Robin (q=2)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P2     | P3     | P1*    | P2*    | P1*    |
+  0        2        4        6        8        10       11       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  2] P1     (duracion=2) [Interrumpido]
+  [ 2 -  4] P2     (duracion=2) [Interrumpido]
+  [ 4 -  6] P3     (duracion=2)
+  [ 6 -  8] P1     (duracion=2) [Reanudacion] [Interrumpido]
+  [ 8 - 10] P2     (duracion=2) [Reanudacion]
+  [10 - 11] P1     (duracion=1) [Reanudacion]
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        5        1      0         11       11        6         0          
+  P2     1        4        1      2         10       9         5         1          
+  P3     2        2        1      4         6        4         2         2          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 8,00
+  Tiempo medio de espera           : 4,33
+  Tiempo medio de primera respuesta: 1,00
+  Cambios de proceso               : 5 (interrupciones/expropiaciones: 3)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

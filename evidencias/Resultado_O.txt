@@ -1,0 +1,3 @@
+Vocal=O
+Total=54000
+Fichero=texto_prueba.txt

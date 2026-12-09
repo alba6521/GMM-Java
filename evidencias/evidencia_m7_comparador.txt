@@ -1,0 +1,21 @@
+
+TABLA COMPARATIVA DE ALGORITMOS (M7.5)
+-------------------------------------------------------------------------------------------
+Algoritmo                          Espera Med.  Retorno Med. 1a Resp. Med.  Cambios   
+-------------------------------------------------------------------------------------------
+FCFS (First-Come, First-Served)    3,25         5,75         3,25           3         
+SJF (Shortest Job First)           2,50         5,00         2,50           3         
+SRTF (Shortest Remaining Time First) 2,25         4,75         2,00           4         
+Round Robin (q=2)                  3,75         6,25         1,75           5         
+Prioridades sin expropiacion       3,50         6,00         3,50           3         
+Prioridades con expropiacion       3,25         5,75         2,00           4         
+-------------------------------------------------------------------------------------------
+
+Analisis comparativo:
+- FCFS es simple y sin inanicion, pero sufre el efecto convoy ante rafagas largas.
+- SJF y SRTF reducen la espera media, pero pueden provocar inanicion en procesos largos
+  y requieren conocer o estimar la duracion de la rafaga de antemano.
+- Round Robin mejora la primera respuesta y reparte la CPU de forma equitativa,
+  a costa de aumentar los cambios de contexto si el quantum es demasiado pequeno.
+- Prioridades atiende antes tareas criticas, pero sin envejecimiento puede causar inanicion.
+Ningun algoritmo es optimo para todos los escenarios: la eleccion depende del objetivo.

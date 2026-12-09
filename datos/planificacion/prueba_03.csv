@@ -1,0 +1,5 @@
+# Prueba 03 - Round Robin q=2
+# Formato: ID;llegada;rafaga;prioridad
+P1;0;5;1
+P2;1;4;1
+P3;2;2;1

@@ -1,0 +1,15 @@
+MODULO 01 - MONITOR DE ENTORNO
+SO: Windows 11 (10.0 / amd64)
+Java: 21.0.13.0.2 (Microsoft)
+Dir trabajo: C:\Users\albac\.gemini\antigravity\scratch\GMM-Java
+Dir usuario: C:\Users\albac
+Dir temporal: C:\Users\albac\AppData\Local\Temp\
+Procesadores: 12
+Heap total: 252,00 MiB (264241152 bytes)
+Heap libre: 235,11 MiB (246532968 bytes)
+Heap maximo: 4008,00 MiB (4202692608 bytes)
+PATH=C:/Users/albac/.gemini/antigravity/bin;C:\Users\albac\AppData\Roaming\Antigravity\bin;C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\Autofirma\Autofirma;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\albac\.jpm\windows\bin;C:\Users\albac\AppData\Local\Programs\Python\Launcher\;C:\Users\albac\AppData\Local\Microsoft\WindowsApps;C:\Users\albac\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot;C:\Users\albac\AppData\Roaming\npm;C:\Users\albac\AppData\Local\Python\bin;C:\Users\albac\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\albac\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\albac\.dotnet\tools
+JAVA_HOME=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot
+TEMP=C:\Users\albac\AppData\Local\Temp
+TMP=C:\Users\albac\AppData\Local\Temp
+USERPROFILE=C:\Users\albac

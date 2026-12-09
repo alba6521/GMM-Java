@@ -1,0 +1,59 @@
+
+--- M6.1 Tareas definidas ---
+  T1 | L(T1)=[a, b] | E(T1)=[x]
+  T2 | L(T2)=[x, c] | E(T2)=[y]
+  T3 | L(T3)=[d] | E(T3)=[a]
+  T4 | L(T4)=[e] | E(T4)=[z, y]
+
+--- M6.2 / M6.3 Analisis por parejas y justificacion ---
+
+Pareja (T1, T2): INCOMPATIBLES (dependencia detectada)
+  1) E(T1) n L(T2) = vacio -> INCUMPLE [RAW]
+  2) L(T1) n E(T2) = vacio -> CUMPLE
+  3) E(T1) n E(T2) = vacio -> CUMPLE
+     -> Conflicto RAW (Read After Write) en variables: [x]
+
+Pareja (T1, T3): INCOMPATIBLES (dependencia detectada)
+  1) E(T1) n L(T3) = vacio -> CUMPLE
+  2) L(T1) n E(T3) = vacio -> INCUMPLE [WAR]
+  3) E(T1) n E(T3) = vacio -> CUMPLE
+     -> Conflicto WAR (Write After Read) en variables: [a]
+
+Pareja (T1, T4): COMPATIBLES en paralelo
+  1) E(T1) n L(T4) = vacio -> CUMPLE
+  2) L(T1) n E(T4) = vacio -> CUMPLE
+  3) E(T1) n E(T4) = vacio -> CUMPLE
+
+Pareja (T2, T3): COMPATIBLES en paralelo
+  1) E(T2) n L(T3) = vacio -> CUMPLE
+  2) L(T2) n E(T3) = vacio -> CUMPLE
+  3) E(T2) n E(T3) = vacio -> CUMPLE
+
+Pareja (T2, T4): INCOMPATIBLES (dependencia detectada)
+  1) E(T2) n L(T4) = vacio -> CUMPLE
+  2) L(T2) n E(T4) = vacio -> CUMPLE
+  3) E(T2) n E(T4) = vacio -> INCUMPLE [WAW]
+     -> Conflicto WAW (Write After Write) en variables: [y]
+
+Pareja (T3, T4): COMPATIBLES en paralelo
+  1) E(T3) n L(T4) = vacio -> CUMPLE
+  2) L(T3) n E(T4) = vacio -> CUMPLE
+  3) E(T3) n E(T4) = vacio -> CUMPLE
+
+--- M6.4 Matriz de compatibilidad ---
+            T1              T2              T3              T4              
+T1          ---             NO(RAW)         NO(WAR)         SI              
+T2          NO(RAW)         ---             SI              NO(WAW)         
+T3          NO(WAR)         SI              ---             SI              
+T4          SI              NO(WAW)         SI              ---             
+
+--- M6.5 Grafo de dependencias (lista de aristas y esquema textual) ---
+  T1 ---> T2  [RAW | variables: [x]]
+  T1 ---> T3  [WAR | variables: [a]]
+  T2 ---> T4  [WAW | variables: [y]]
+
+Nota metodologica:
+El analisis de Bernstein es un modelo estatico basado en conjuntos declarados de
+lectura/escritura. No garantiza por si solo la ausencia de problemas reales de
+concurrencia (aliasing de referencias, E/S compartida, operaciones no atomicas
+o condiciones de carrera dinamicas).

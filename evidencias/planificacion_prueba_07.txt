@@ -1,0 +1,57 @@
+================================================================================
+PRUEBA 07 | FCFS frente a SJF (llegadas tardias)
+Objetivo: Analizar las llegadas tardias
+Procesos: P1(t=0,r=6,p=1) P2(t=5,r=2,p=1) P3(t=6,r=1,p=1) 
+================================================================================
+Algoritmo: SJF (Shortest Job First)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P3     | P2     |
+  0        6        7        9        
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  6] P1     (duracion=6)
+  [ 6 -  7] P3     (duracion=1)
+  [ 7 -  9] P2     (duracion=2)
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        6        1      0         6        6         0         0          
+  P2     5        2        1      7         9        4         2         2          
+  P3     6        1        1      6         7        1         0         0          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 3,67
+  Tiempo medio de espera           : 0,67
+  Tiempo medio de primera respuesta: 0,67
+  Cambios de proceso               : 2 (interrupciones/expropiaciones: 0)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.
+
+--- Comparacion directa solicitada ---
+Algoritmo: FCFS (First-Come, First-Served)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | P2     | P3     |
+  0        6        8        9        
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  6] P1     (duracion=6)
+  [ 6 -  8] P2     (duracion=2)
+  [ 8 -  9] P3     (duracion=1)
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        6        1      0         6        6         0         0          
+  P2     5        2        1      6         8        3         1         1          
+  P3     6        1        1      8         9        3         2         2          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 4,00
+  Tiempo medio de espera           : 1,00
+  Tiempo medio de primera respuesta: 1,00
+  Cambios de proceso               : 2 (interrupciones/expropiaciones: 0)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

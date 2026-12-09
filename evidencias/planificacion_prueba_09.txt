@@ -1,0 +1,61 @@
+================================================================================
+PRUEBA 09 | Prueba propia 1: Intervalos de CPU inactiva
+Objetivo: Verificar huecos IDLE entre rafagas distanciadas
+Procesos: P1(t=0,r=3,p=1) P2(t=5,r=4,p=1) P3(t=11,r=2,p=1) 
+================================================================================
+Algoritmo: FCFS (First-Come, First-Served)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | IDLE   | P2     | IDLE   | P3     |
+  0        3        5        9        11       13       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  3] P1     (duracion=3)
+  [ 3 -  5] CPU INACTIVA (duracion=2)
+  [ 5 -  9] P2     (duracion=4)
+  [ 9 - 11] CPU INACTIVA (duracion=2)
+  [11 - 13] P3     (duracion=2)
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        3        1      0         3        3         0         0          
+  P2     5        4        1      5         9        4         0         0          
+  P3     11       2        1      11        13       2         0         0          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 3,00
+  Tiempo medio de espera           : 0,00
+  Tiempo medio de primera respuesta: 0,00
+  Cambios de proceso               : 2 (interrupciones/expropiaciones: 0)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.
+
+--- Comparacion directa solicitada ---
+Algoritmo: SRTF (Shortest Remaining Time First)
+--------------------------------------------------------------------------------
+Diagrama de Gantt:
+  | P1     | IDLE   | P2     | IDLE   | P3     |
+  0        3        5        9        11       13       
+  (* indica reanudacion tras interrupcion; IDLE indica CPU inactiva)
+
+Detalle de intervalos:
+  [ 0 -  3] P1     (duracion=3)
+  [ 3 -  5] CPU INACTIVA (duracion=2)
+  [ 5 -  9] P2     (duracion=4)
+  [ 9 - 11] CPU INACTIVA (duracion=2)
+  [11 - 13] P3     (duracion=2)
+
+Metricas por proceso:
+  ID     Llegada  Rafaga   Prio   1a_Ejec   Fin      Retorno   Espera    Respuesta  
+  P1     0        3        1      0         3        3         0         0          
+  P2     5        4        1      5         9        4         0         0          
+  P3     11       2        1      11        13       2         0         0          
+
+Resumen estadistico:
+  Tiempo medio de retorno          : 3,00
+  Tiempo medio de espera           : 0,00
+  Tiempo medio de primera respuesta: 0,00
+  Cambios de proceso               : 2 (interrupciones/expropiaciones: 0)
+  Nota: T_retorno mide el tiempo total desde la llegada hasta la finalizacion,
+        mientras que T_respuesta mide solo la espera hasta la primera vez que entra en CPU.

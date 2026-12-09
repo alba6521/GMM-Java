@@ -1,0 +1,145 @@
+
+====================================================
+         GMM-JAVA | GESTOR MULTIPROCESO
+====================================================
+Sistema operativo: Windows (Windows 11)
+Version de Java: 21.0.13.0.2
+Procesadores disponibles: 12
+====================================================
+[1] Informacion del sistema
+[2] Ejecutor multiplataforma de comandos
+[3] Control y supervision de procesos
+[4] Gestion de entrada/salida y logs
+[5] Procesamiento paralelo de ficheros
+[6] Analisis de dependencias de Bernstein
+[7] Simulador de planificacion de CPU
+[8] Consultar registros de ejecucion
+[0] Salir
+
+Seleccione una opcion: Entrada no valida. Debe introducir un numero entero.
+
+Seleccione una opcion: Entrada fuera de rango. Introduzca un valor entre 0 y 8.
+
+Seleccione una opcion: 
+====================================================
+  MODULO 01 | MONITOR DE ENTORNO Y PROPIEDADES DEL SISTEMA
+====================================================
+
+----------------------------------------------------
+  M1.1. Identificacion del sistema operativo (System.getProperty)
+----------------------------------------------------
+Sistema operativo      : Windows 11
+Version / Arquitectura : 10.0 / amd64
+Version de Java        : 21.0.13.0.2 (Microsoft)
+Directorio de trabajo  : C:\Users\albac\.gemini\antigravity\scratch\GMM-Java
+Directorio personal    : C:\Users\albac
+Directorio temporal    : C:\Users\albac\AppData\Local\Temp\
+
+----------------------------------------------------
+  M1.2. Informacion de la JVM (Runtime.getRuntime)
+----------------------------------------------------
+Procesadores disponibles : 12
+Memoria total del heap   : 252,00 MiB (264241152 bytes)
+Memoria libre del heap   : 247,56 MiB (259585448 bytes)
+Memoria maxima de la JVM : 4008,00 MiB (4202692608 bytes)
+NOTA: Estas cantidades corresponden a la memoria gestionada por el heap de la JVM
+      y no representan necesariamente la memoria RAM fisica total del equipo.
+
+----------------------------------------------------
+  M1.3. Variables de entorno relevantes (ProcessBuilder.environment)
+----------------------------------------------------
+PATH         = C:/Users/albac/.gemini/antigravity/bin;C:\Users\albac\AppData\Roaming\Antigravity\bin;C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\Autofirma\Autofirma;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\albac\.jpm\windows\bin;C:\Users\albac\AppData\Local\Programs\Python\Launcher\;C:\Users\albac\AppData\Local\Microsoft\WindowsApps;C:\Users\albac\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot;C:\Users\albac\AppData\Roaming\npm;C:\Users\albac\AppData\Local\Python\bin;C:\Users\albac\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\albac\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\albac\.dotnet\tools
+JAVA_HOME    = C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot
+TEMP         = C:\Users\albac\AppData\Local\Temp
+TMP          = C:\Users\albac\AppData\Local\Temp
+USERPROFILE  = C:\Users\albac
+
+----------------------------------------------------
+  M1.4. Identificacion multiplataforma
+----------------------------------------------------
+Plataforma detectada   : Windows
+Estado de compatibilidad: SOPORTADO para ejecucion de comandos especificos.
+
+Pulse ENTER para continuar...
+====================================================
+         GMM-JAVA | GESTOR MULTIPROCESO
+====================================================
+Sistema operativo: Windows (Windows 11)
+Version de Java: 21.0.13.0.2
+Procesadores disponibles: 12
+====================================================
+[1] Informacion del sistema
+[2] Ejecutor multiplataforma de comandos
+[3] Control y supervision de procesos
+[4] Gestion de entrada/salida y logs
+[5] Procesamiento paralelo de ficheros
+[6] Analisis de dependencias de Bernstein
+[7] Simulador de planificacion de CPU
+[8] Consultar registros de ejecucion
+[0] Salir
+
+Seleccione una opcion: 
+====================================================
+  REGISTROS DE EJECUCION DE GMM-JAVA
+====================================================
+
+----------------------------------------------------
+  Historial de procesos en la sesion actual
+----------------------------------------------------
+No hay ejecuciones registradas en la sesion actual.
+
+----------------------------------------------------
+  Registro persistente (C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\logs\gmm_ejecuciones.log)
+----------------------------------------------------
+... mostrando las ultimas 30 de 74 lineas ...
+[2026-12-09 16:50:38] [PROCESO] Estado=ERROR | PID=23976 | Salida=42 | Duracion=143 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --exit 42
+[2026-12-09 16:50:39] [PROCESO] Estado=CANCELADO | PID=20440 | Salida=1 | Duracion=513 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --sleep 15000
+[2026-12-09 16:50:39] [PROCESO] Estado=COMPLETADO | PID=2744 | Salida=0 | Duracion=112 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --ok M4.1-captura-stdout
+[2026-12-09 16:50:39] [MODULO_04] M4.1 Captura stdout finalizada (estado=COMPLETADO).
+[2026-12-09 16:50:39] [PROCESO] Estado=ERROR | PID=11112 | Salida=3 | Duracion=88 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --error-controlado
+[2026-12-09 16:50:39] [MODULO_04] M4.2 Captura stderr finalizada (salida=3).
+[2026-12-09 16:50:39] [PROCESO] Estado=COMPLETADO | PID=4104 | Salida=0 | Duracion=86 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --flujos-mixtos
+[2026-12-09 16:50:39] [MODULO_04] M4.3 redirectErrorStream(true) ejecutado.
+[2026-12-09 16:50:39] [PROCESO] Estado=COMPLETADO | PID=2288 | Salida=0 | Duracion=125 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --ok Primera escritura (sobrescritura)
+[2026-12-09 16:50:39] [PROCESO] Estado=COMPLETADO | PID=928 | Salida=0 | Duracion=131 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --ok Segunda escritura (anexion)
+[2026-12-09 16:50:40] [PROCESO] Estado=ERROR | PID=3700 | Salida=3 | Duracion=91 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --error-controlado
+[2026-12-09 16:50:40] [MODULO_04] M4.4 Registro en ficheros completado en C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\logs
+[2026-12-09 16:50:40] [MODULO_04] M4.5 Comunicacion con EcoLector completada (2 mensajes).
+[2026-12-09 16:50:40] [MODULO_04] M4.5 Comunicacion con EcoLector completada (1 mensajes).
+[2026-12-09 16:50:40] [PROCESO] Estado=COMPLETADO | PID=13916 | Salida=0 | Duracion=117 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ClaseAuxiliarDemo --ok M4.6-inheritIO-directo-a-consola
+[2026-12-09 16:50:40] [MODULO_04] M4.6 inheritIO() ejecutado (estado=COMPLETADO).
+[2026-12-09 16:50:40] [PROCESO] Estado=COMPLETADO | PID=6748 | Salida=0 | Duracion=139 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt A C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_A.txt
+[2026-12-09 16:50:40] [PROCESO] Estado=COMPLETADO | PID=11272 | Salida=0 | Duracion=126 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt E C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_E.txt
+[2026-12-09 16:50:40] [PROCESO] Estado=COMPLETADO | PID=15640 | Salida=0 | Duracion=149 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt I C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_I.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=11196 | Salida=0 | Duracion=151 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt O C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_O.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=10488 | Salida=0 | Duracion=136 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt U C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_U.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=19912 | Salida=0 | Duracion=188 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt A C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_A.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=16748 | Salida=0 | Duracion=186 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt E C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_E.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=23524 | Salida=0 | Duracion=193 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt I C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_I.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=8500 | Salida=0 | Duracion=191 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt O C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_O.txt
+[2026-12-09 16:50:41] [PROCESO] Estado=COMPLETADO | PID=12028 | Salida=0 | Duracion=187 ms | Dir=C:\Users\albac\.gemini\antigravity\scratch\GMM-Java | Cmd=C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -cp out\main;out\test es.ilerna.psp.gmm.worker.ProcesadorFichero C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\datos\texto_prueba.txt U C:\Users\albac\.gemini\antigravity\scratch\GMM-Java\resultados\Resultado_U.txt
+[2026-12-09 16:50:41] [MODULO_05] Fichero=texto_prueba.txt | Secuencial=699,66 ms | Concurrente=203,79 ms | CoincideRef=true
+[2026-12-09 16:50:41] [EVIDENCIAS] Exportadas todas las evidencias en 'evidencias/'.
+[2026-12-09 16:50:41] [SISTEMA] Inicio de sesion GMM-Java.
+[2026-12-09 16:50:41] [MODULO_01] Consulta de entorno completada. SO=Windows 11, JVM=21.0.13.0.2, CPUs=12
+
+Pulse ENTER para continuar...
+====================================================
+         GMM-JAVA | GESTOR MULTIPROCESO
+====================================================
+Sistema operativo: Windows (Windows 11)
+Version de Java: 21.0.13.0.2
+Procesadores disponibles: 12
+====================================================
+[1] Informacion del sistema
+[2] Ejecutor multiplataforma de comandos
+[3] Control y supervision de procesos
+[4] Gestion de entrada/salida y logs
+[5] Procesamiento paralelo de ficheros
+[6] Analisis de dependencias de Bernstein
+[7] Simulador de planificacion de CPU
+[8] Consultar registros de ejecucion
+[0] Salir
+
+Seleccione una opcion: 
+Cerrando GMM-Java. Hasta pronto.

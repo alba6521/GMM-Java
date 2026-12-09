@@ -1,0 +1,2 @@
+[STDERR] Error controlado generado por ClaseAuxiliarDemo (codigo 3).
+[STDERR] Detalle tecnico: validacion simulada fallida.
